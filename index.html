@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="FlexiMart - Shop electronics, fashion, watches, furniture and more.">
+<title>FlexiMart | Online Shopping</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a href="#main" class="skip-link">Skip to content</a>
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <div class="container header__top">
+    <a href="index.html" class="logo">FlexiMart</a>
+    <form class="search" role="search" action="search.html" method="get">
+      <label for="search-input" class="visually-hidden">Search products</label>
+      <input id="search-input" class="search__input" type="search" name="q"
+             placeholder="Search for products, brands and more" autocomplete="off">
+      <button class="search__btn" type="submit" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      </button>
+    </form>
+    <button class="location" type="button" aria-label="Change delivery location">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+      <span class="location__text">
+        <small>Deliver to</small>
+        <strong>Chhatrapati Sambhajinagar</strong>
+      </span>
+    </button>
+  </div>
+  <nav class="navbar" aria-label="Categories">
+    <div class="container navbar__inner">
+      <ul class="nav-links">
+        <li><a href="#electro">Electronics</a></li>
+        <li><a href="#fashion">Men's fashion</a></li>
+        <li><a href="#womens-fashion">Women's fashion</a></li>
+        <li><a href="#babies">Babies</a></li>
+        <li><a href="#watches">Watches</a></li>
+        <li><a href="#furniture">Furniture</a></li>
+        <li><a href="./appliances/index.html">Appliances</a></li>
+        <li><a href="#mobiles">Mobiles</a></li>
+        <li><a href="#laptops">Laptops</a></li>
+      </ul>
+      <a href="cart.html" class="cart" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM1 2v2h2l3.6 7.6-1.35 2.4A2 2 0 0 0 7 17h12v-2H7.42l.93-1.7h7.45a2 2 0 0 0 1.75-1.03L21 5H5.2l-.94-3H1z"/></svg>
+        <span class="cart__count" id="cart-count">0</span>
+      </a>
+    </div>
+  </nav>
+</header>
+<!-- ================= MAIN ================= -->
+<main id="main">
+  <!-- ================= HERO ================= -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container">
+      <div class="hero__inner">
+
+        <div class="hero__content">
+          <p class="hero__badge">Festive sale is live</p>
+          <h1 class="hero__title" id="hero-title">Everything you need, delivered to your door</h1>
+          <p class="hero__text">
+            Shop phones, laptops, watches, fashion and furniture from trusted brands, with up to 60% off this week.
+          </p>
+          <div class="hero__actions">
+            <a href="./electronics/index.html" class="btn btn--primary">Shop electronics</a>
+            <a href="#fashion" class="btn btn--ghost">Browse fashion</a>
+          </div>
+        </div>
+        <div class="hero__media">
+          <img src="./images/heroimg.avif"
+               alt="Featured products including a phone, laptop and headphones"
+               width="600" height="450"
+               fetchpriority="high">
+          <span class="chip chip--top" aria-hidden="true">Free delivery</span>
+          <span class="chip chip--bottom" aria-hidden="true">Up to 60% off</span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ================= MEN'S FASHION ================= -->
+  <section class="section" id="fashion" aria-labelledby="fashion-title">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title" id="fashion-title">Men's fashion</h2>
+        <a href="fashion.html?for=men" class="link-more">View all</a>
+      </div>
+      <!-- Row 1: clothing -->
+      <div class="panel">
+        <div class="panel__head">
+          <h3 class="panel__title">Men's clothing</h3>
+        </div>
+        <div class="tiles">
+          <a href="products.html?cat=mens-shirts" class="tile">
+            <div class="tile__img">
+              <img src="./images/mens-shirts.avif" alt="Men's shirts" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Shirts</span>
+            <span class="tile__offer">Min. 40% off</span>
+          </a>
+          <a href="products.html?cat=mens-tshirts" class="tile">
+            <div class="tile__img">
+              <img src="./images/mens-tshirts.avif" alt="Men's T-shirts" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">T-shirts</span>
+            <span class="tile__offer">Under ₹499</span>
+          </a>
+          <a href="products.html?cat=mens-jackets" class="tile">
+            <div class="tile__img">
+              <img src="./images/mens-jackets.avif" alt="Men's jackets" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Jackets</span>
+            <span class="tile__offer">Up to 50% off</span>
+          </a>
+        </div>
+      </div>
+      <!-- Row 2: footwear & accessories -->
+      <div class="panel">
+        <div class="panel__head">
+          <h3 class="panel__title">Footwear &amp; accessories</h3>
+        </div>
+        <div class="tiles">
+          <a href="products.html?cat=mens-shoes" class="tile">
+            <div class="tile__img">
+              <img src="./images/mens-shoe.avif" alt="Men's shoes" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Shoes</span>
+            <span class="tile__offer">Min. 30% off</span>
+          </a>
+          <a href="products.html?cat=mens-watches" class="tile">
+            <div class="tile__img">
+              <img src="./images/mens-watches.jpg" alt="Men's watches" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Watches</span>
+            <span class="tile__offer">Up to 70% off</span>
+          </a>
+          <a href="products.html?cat=mens-deodorants" class="tile">
+            <div class="tile__img">
+              <img src="./images/mens-deodrants.avif" alt="Men's deodorants" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Deodorants</span>
+            <span class="tile__offer">Buy 2 get 1 free</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ================= WOMEN'S FASHION ================= -->
+  <section class="section" id="womens-fashion" aria-labelledby="womens-fashion-title">
+    <div class="container">
+
+      <div class="section__head">
+        <h2 class="section__title" id="womens-fashion-title">Women's fashion</h2>
+        <a href="fashion.html?for=women" class="link-more">View all</a>
+      </div>
+      <!-- Row 1: clothing -->
+      <div class="panel">
+        <div class="panel__head">
+          <h3 class="panel__title">Women's clothing</h3>
+        </div>
+        <div class="tiles">
+          <a href="products.html?cat=womens-dresses" class="tile">
+            <div class="tile__img">
+              <img src="./images/women-dress.avif" alt="Women's dresses" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Dresses</span>
+            <span class="tile__offer">Min. 40% off</span>
+          </a>
+          <a href="products.html?cat=womens-tshirts" class="tile">
+            <div class="tile__img">
+              <img src="./images/women-tshirt.avif" alt="Women's T-shirts" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">T-shirts</span>
+            <span class="tile__offer">Under ₹499</span>
+          </a>
+          <a href="products.html?cat=womens-jackets" class="tile">
+            <div class="tile__img">
+              <img src="./images/women-jacket1.jpg" alt="Women's jackets" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Jackets</span>
+            <span class="tile__offer">Up to 50% off</span>
+          </a>
+        </div>
+      </div>
+      <!-- Row 2: footwear & accessories -->
+      <div class="panel">
+        <div class="panel__head">
+          <h3 class="panel__title">Footwear &amp; accessories</h3>
+        </div>
+        <div class="tiles">
+          <a href="products.html?cat=womens-shoes" class="tile">
+            <div class="tile__img">
+              <img src="./images/women-shoes.avif" alt="Women's shoes" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Shoes</span>
+            <span class="tile__offer">Min. 30% off</span>
+          </a>
+          <a href="products.html?cat=womens-watches" class="tile">
+            <div class="tile__img">
+              <img src="./images/women-watch.avif" alt="Women's watches" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Watches</span>
+            <span class="tile__offer">Up to 70% off</span>
+          </a>
+          <a href="products.html?cat=womens-deodorants" class="tile">
+            <div class="tile__img">
+              <img src="./images/women-deos.avif" alt="Women's deodorants" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Deodorants</span>
+            <span class="tile__offer">Buy 2 get 1 free</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- ================= BABIES ================= -->
+  <section class="section" id="babies" aria-labelledby="babies-title">
+    <div class="container">
+      <div class="section__head">
+        <h2 class="section__title" id="babies-title">Babies</h2>
+        <a href="babies.html" class="link-more">View all</a>
+      </div>
+      <div class="panel">
+        <div class="panel__head">
+          <h3 class="panel__title">Baby care &amp; clothing</h3>
+        </div>
+        <div class="tiles">
+          <a href="products.html?cat=baby-powder" class="tile">
+            <div class="tile__img">
+              <img src="./images/baby-powder.avif" alt="Baby powder" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Baby powder</span>
+            <span class="tile__offer">Min. 20% off</span>
+          </a>
+          <a href="products.html?cat=baby-dresses" class="tile">
+            <div class="tile__img">
+              <img src="./images/baby-dress1.jpg" alt="Baby dresses" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Baby dresses</span>
+            <span class="tile__offer">Up to 50% off</span>
+          </a>
+          <a href="products.html?cat=baby-essentials" class="tile">
+            <div class="tile__img">
+              <img src="./images/baby-essentials.avif" alt="Baby essentials" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Baby essentials</span>
+            <span class="tile__offer">Starting at ₹99</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer__grid">
+
+    <!-- Brand + social -->
+    <div class="footer__brand">
+      <a href="index.html" class="footer__logo">FlexiMart</a>
+      <p class="footer__about">
+        Electronics, fashion, watches, furniture and more, delivered across Chhatrapati Sambhajinagar and beyond.
+      </p>
+
+      <ul class="social" aria-label="Follow us">
+        <li>
+          <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:support@fleximart.com" aria-label="Email us">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://facebook.com/yourpage" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="tel:+910000000000" aria-label="Call us">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+    <!-- Shop -->
+    <nav class="footer__col" aria-label="Shop">
+      <h2 class="footer__heading">Shop</h2>
+      <ul>
+        <li><a href="#electro">Electronics</a></li>
+        <li><a href="#fashion">Men's fashion</a></li>
+        <li><a href="#womens-fashion">Women's fashion</a></li>
+        <li><a href="#babies">Babies</a></li>
+        <li><a href="#furniture">Furniture</a></li>
+      </ul>
+    </nav>
+    <!-- Help -->
+    <nav class="footer__col" aria-label="Help">
+      <h2 class="footer__heading">Help</h2>
+      <ul>
+        <li><a href="track-order.html">Track order</a></li>
+        <li><a href="returns.html">Returns &amp; refunds</a></li>
+        <li><a href="shipping.html">Shipping info</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+      </ul>
+    </nav>
+    <!-- Contact -->
+    <div class="footer__col">
+      <h2 class="footer__heading">Contact</h2>
+      <ul class="contact">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor" stroke="none"/></svg>
+          <span>Chhatrapati Sambhajinagar, Maharashtra, India</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:support@fleximart.com">support@fleximart.com</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <a href="tel:+910000000000">+91 00000 00000</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Mon to Sat, 9 AM to 7 PM</span>
+        </li>
+      </ul>
+    </div>
+  </div>
+ <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <p>&copy; 2026 FlexiMart. All rights reserved.</p>
+      <ul class="footer__legal">
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="terms.html">Terms of use</a></li>
+        <li><a href="#main">Back to top</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="./script.js"></script>
+</body>
+</html>

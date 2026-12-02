@@ -1,0 +1,263 @@
+/* ==========================
+   1. UNIVERSAL RESET
+========================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* ==========================
+   2. BODY STYLING
+========================== */
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+
+  background: linear-gradient(135deg,
+      #141e30,
+      #243b55);
+}
+
+/* ==========================
+   3. MAIN CONTAINER
+========================== */
+
+.signup-container {
+  width: 100%;
+  max-width: 430px;
+}
+
+/* ==========================
+   4. FORM CARD
+========================== */
+
+.signup-box {
+  width: 100%;
+  background: #ffffff;
+  padding: 40px 35px;
+  border-radius: 18px;
+
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+
+  animation: fadeIn 0.6s ease;
+}
+
+/* ==========================
+   5. FLEXIMART LOGO
+========================== */
+
+.logo {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.logo h1 {
+  font-size: 34px;
+  font-weight: 800;
+  color: #243b55;
+  letter-spacing: 1px;
+}
+
+.logo h1 span {
+  color: #00a8ff;
+}
+
+.logo p {
+  font-size: 13px;
+  color: #777777;
+  margin-top: 5px;
+}
+
+/* ==========================
+   6. FORM HEADING
+========================== */
+
+.form-heading {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.form-heading h2 {
+  font-size: 25px;
+  color: #222222;
+  margin-bottom: 8px;
+}
+
+.form-heading p {
+  font-size: 14px;
+  color: #777777;
+}
+
+/* ==========================
+   7. INPUT GROUP
+========================== */
+
+.input-group {
+  margin-bottom: 22px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 9px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px 15px;
+
+  border: 1px solid #d5d5d5;
+  border-radius: 9px;
+
+  outline: none;
+  font-size: 14px;
+
+  transition: all 0.3s ease;
+}
+
+.input-group input::placeholder {
+  color: #aaaaaa;
+}
+
+.input-group input:focus {
+  border-color: #00a8ff;
+
+  box-shadow: 0 0 8px rgba(0, 168, 255, 0.2);
+}
+
+/* ==========================
+   8. SIGNUP / LOGIN BUTTON
+========================== */
+
+.signup-btn {
+  width: 100%;
+  padding: 14px;
+
+  background: linear-gradient(135deg,
+      #007bff,
+      #00b4db);
+
+  border: none;
+  border-radius: 9px;
+
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 700;
+
+  cursor: pointer;
+
+  margin-top: 5px;
+
+  transition: all 0.3s ease;
+}
+
+.signup-btn:hover {
+  background: linear-gradient(135deg,
+      #0056b3,
+      #008bb5);
+
+  transform: translateY(-2px);
+
+  box-shadow: 0 6px 15px rgba(0, 123, 255, 0.3);
+}
+
+.signup-btn:active {
+  transform: scale(0.98);
+}
+
+/* ==========================
+   9. LOGIN / SIGNUP LINK
+========================== */
+
+.login-link {
+  text-align: center;
+  margin-top: 25px;
+
+  font-size: 14px;
+  color: #666666;
+}
+
+.login-link a {
+  color: #007bff;
+  text-decoration: none;
+  font-weight: 700;
+
+  transition: color 0.3s ease;
+}
+
+.login-link a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* ==========================
+   10. FOOTER
+========================== */
+
+.footer-text {
+  text-align: center;
+
+  margin-top: 30px;
+  padding-top: 18px;
+
+  border-top: 1px solid #eeeeee;
+
+  color: #999999;
+  font-size: 12px;
+}
+
+/* ==========================
+   11. FADE IN ANIMATION
+========================== */
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ==========================
+   12. RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 480px) {
+
+  body {
+    padding: 15px;
+  }
+
+  .signup-box {
+    padding: 30px 22px;
+  }
+
+  .logo h1 {
+    font-size: 29px;
+  }
+
+  .form-heading h2 {
+    font-size: 22px;
+  }
+
+  .input-group input {
+    padding: 12px;
+  }
+
+  .signup-btn {
+    padding: 13px;
+  }
+}

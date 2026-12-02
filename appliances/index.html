@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shop home appliances at FlexiMart: refrigerators, washing machines, air conditioners, microwaves and more.">
+<title>Home appliances | FlexiMart</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content</a>
+
+<!-- ================= HEADER ================= -->
+<header class="header">
+  <div class="container header__top">
+    <a href="index.html" class="logo">FlexiMart</a>
+
+    <form class="search" role="search" action="search.html" method="get">
+      <label for="search-input" class="visually-hidden">Search products</label>
+      <input id="search-input" class="search__input" type="search" name="q"
+             placeholder="Search for products, brands and more" autocomplete="off">
+      <button class="search__btn" type="submit" aria-label="Search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.79l-.28-.27A6.47 6.47 0 0 0 16 9.5 6.5 6.5 0 1 0 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/></svg>
+      </button>
+    </form>
+
+    <button class="location" type="button" aria-label="Change delivery location">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+      <span class="location__text">
+        <small>Deliver to</small>
+        <strong>Chhatrapati Sambhajinagar</strong>
+      </span>
+    </button>
+  </div>
+
+  <nav class="navbar" aria-label="Categories">
+    <div class="container navbar__inner">
+      <ul class="nav-links">
+        <li><a href="index.html#electro">Electronics</a></li>
+        <li><a href="index.html#fashion">Men's fashion</a></li>
+        <li><a href="index.html#womens-fashion">Women's fashion</a></li>
+        <li><a href="index.html#babies">Babies</a></li>
+        <li><a href="index.html#watches">Watches</a></li>
+        <li><a href="index.html#furniture">Furniture</a></li>
+        <li><a href="appliances.html" aria-current="page">Appliances</a></li>
+        <li><a href="index.html#mobiles">Mobiles</a></li>
+        <li><a href="index.html#laptops">Laptops</a></li>
+      </ul>
+
+      <a href="cart.html" class="cart" aria-label="Cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM1 2v2h2l3.6 7.6-1.35 2.4A2 2 0 0 0 7 17h12v-2H7.42l.93-1.7h7.45a2 2 0 0 0 1.75-1.03L21 5H5.2l-.94-3H1z"/></svg>
+        <span class="cart__count" id="cart-count">0</span>
+      </a>
+    </div>
+  </nav>
+</header>
+
+<!-- ================= MAIN ================= -->
+<main id="main">
+
+  <!-- ================= APPLIANCES ================= -->
+  <section class="section" id="appliances" aria-labelledby="appliances-title">
+    <div class="container">
+
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="index.html">Home</a></li>
+          <li aria-current="page">Appliances</li>
+        </ol>
+      </nav>
+
+      <div class="section__head">
+        <h1 class="section__title" id="appliances-title">Home appliances</h1>
+        <a href="products.html?cat=appliances" class="link-more">View all</a>
+      </div>
+
+      <!-- Row 1: Kitchen -->
+      <div class="panel">
+        <div class="panel__head">
+          <h2 class="panel__title">Kitchen appliances</h2>
+        </div>
+        <div class="tiles">
+          <a href="products.html?cat=refrigerators" class="tile">
+            <div class="tile__img">
+              <img src="../images/refrigerator.avif" alt="Refrigerators" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Refrigerators</span>
+            <span class="tile__offer">Up to 35% off</span>
+          </a>
+          <a href="products.html?cat=microwaves" class="tile">
+            <div class="tile__img">
+              <img src="../images/micro-wave_oven.avif" alt="Microwave ovens" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Microwave ovens</span>
+            <span class="tile__offer">Min. 25% off</span>
+          </a>
+          <a href="products.html?cat=mixer-grinders" class="tile">
+            <div class="tile__img">
+              <img src="../images/mixer-grinder.avif" alt="Mixer grinders" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Mixer grinders</span>
+            <span class="tile__offer">Starting at ₹1,299</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Row 2: Cooling & heating -->
+      <div class="panel">
+        <div class="panel__head">
+          <h2 class="panel__title">Cooling &amp; heating</h2>
+        </div>
+        <div class="tiles">
+          <a href="products.html?cat=air-conditioners" class="tile">
+            <div class="tile__img">
+              <img src="../images/air-conditioner.avif" alt="Air conditioners" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Air conditioners</span>
+            <span class="tile__offer">Up to 40% off</span>
+          </a>
+          <a href="products.html?cat=fans" class="tile">
+            <div class="tile__img">
+              <img src="../images/ceiling-fan.avif" alt="Ceiling fans" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Ceiling fans</span>
+            <span class="tile__offer">Starting at ₹999</span>
+          </a>
+          <a href="products.html?cat=water-heaters" class="tile">
+            <div class="tile__img">
+              <img src="../images/hot-water-heater.avif" alt="Water heaters" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Water heaters</span>
+            <span class="tile__offer">Min. 30% off</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Row 3: Cleaning & laundry -->
+      <div class="panel">
+        <div class="panel__head">
+          <h2 class="panel__title">Cleaning &amp; laundry</h2>
+        </div>
+        <div class="tiles">
+          <a href="products.html?cat=washing-machines" class="tile">
+            <div class="tile__img">
+              <img src="../images/washing-machine.avif" alt="Washing machines" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Washing machines</span>
+            <span class="tile__offer">Up to 45% off</span>
+          </a>
+          <a href="products.html?cat=vacuum-cleaners" class="tile">
+            <div class="tile__img">
+              <img src="../images/vacuam-cleaner.avif" alt="Vacuum cleaners" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Vacuum cleaners</span>
+            <span class="tile__offer">Min. 20% off</span>
+          </a>
+          <a href="products.html?cat=irons" class="tile">
+            <div class="tile__img">
+              <img src="../images/irons.avif" alt="Steam irons" width="300" height="200" loading="lazy">
+            </div>
+            <span class="tile__title">Steam irons</span>
+            <span class="tile__offer">Under ₹999</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container footer__grid">
+
+    <div class="footer__brand">
+      <a href="index.html" class="footer__logo">FlexiMart</a>
+      <p class="footer__about">
+        Electronics, fashion, watches, furniture and more, delivered across Chhatrapati Sambhajinagar and beyond.
+      </p>
+
+      <ul class="social" aria-label="Follow us">
+        <li>
+          <a href="https://instagram.com/yourhandle" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="mailto:support@fleximart.com" aria-label="Email us">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://facebook.com/yourpage" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="tel:+910000000000" aria-label="Call us">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+
+    <nav class="footer__col" aria-label="Shop">
+      <h2 class="footer__heading">Shop</h2>
+      <ul>
+        <li><a href="index.html#electro">Electronics</a></li>
+        <li><a href="index.html#fashion">Men's fashion</a></li>
+        <li><a href="index.html#womens-fashion">Women's fashion</a></li>
+        <li><a href="index.html#babies">Babies</a></li>
+        <li><a href="appliances.html">Appliances</a></li>
+      </ul>
+    </nav>
+
+    <nav class="footer__col" aria-label="Help">
+      <h2 class="footer__heading">Help</h2>
+      <ul>
+        <li><a href="track-order.html">Track order</a></li>
+        <li><a href="returns.html">Returns &amp; refunds</a></li>
+        <li><a href="shipping.html">Shipping info</a></li>
+        <li><a href="faq.html">FAQs</a></li>
+        <li><a href="contact.html">Contact us</a></li>
+      </ul>
+    </nav>
+
+    <div class="footer__col">
+      <h2 class="footer__heading">Contact</h2>
+      <ul class="contact">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="currentColor" stroke="none"/></svg>
+          <span>Chhatrapati Sambhajinagar, Maharashtra, India</span>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <a href="mailto:support@fleximart.com">support@fleximart.com</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <a href="tel:+910000000000">+91 00000 00000</a>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Mon to Sat, 9 AM to 7 PM</span>
+        </li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <p>&copy; 2026 FlexiMart. All rights reserved.</p>
+      <ul class="footer__legal">
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="terms.html">Terms of use</a></li>
+        <li><a href="#main">Back to top</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
